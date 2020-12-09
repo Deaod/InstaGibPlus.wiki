@@ -1,2 +1,2 @@
 [ ] Spectator free-cam stuttering  
-[ ] Hide own beam only
+[x] Hide own beam only
